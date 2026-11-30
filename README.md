@@ -17,21 +17,32 @@
 
 ## About
 
-EgyGuests connects guests and home owners in Egypt with freelancers and merchants who provide home and hospitality services. Customers request a service and follow it live. Providers receive the jobs, do the work and get paid.
+EgyGuests connects guests and home owners in Egypt with freelancers and merchants who provide home and hospitality services, such as pool care, cleaning, transport and hospitality. Customers book a service and follow it live. Providers receive the jobs, do the work and get paid.
 
 **My role:** Mobile engineer (part-time, remote, 2025 – present). I develop both Flutter apps and keep adding features.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/01-home.webp" width="180" alt="Home: choose a service" />
+  <img src="screenshots/02-booking.webp" width="180" alt="Booking with clear prices" />
+  <img src="screenshots/03-live-tracking.webp" width="180" alt="Live provider tracking" />
+  <img src="screenshots/04-chat.webp" width="180" alt="Chat and call inside the order" />
+  <img src="screenshots/05-profile.webp" width="180" alt="Profile, addresses and payment methods" />
+</p>
+
 ## Customer app
 
+- **Service catalog:** search services and filter by category (cleaning, transport, hospitality, pool care and more), with starting prices
+- **Booking flow in 4 steps:** pick the service, the package and how often (once, weekly or every 2 weeks with discounts), with the full price shown before you confirm
+- **Subscriptions:** cancel anytime or skip a visit up to 24 hours before
+- **Live tracking:** see the provider on the map with the arrival time, and cancel the order if needed (Socket.IO)
+- **Chat and calls inside each order:** quick replies, voice notes, attachments, plus voice and video calls (LiveKit, with native incoming-call screens)
 - **Sign-in:** WhatsApp OTP, Google and Apple sign-in, plus a guest mode
-- **Service request flow:** a step-by-step funnel to describe the job, add photos or videos, and set the address
-- **Maps and location:** pick and confirm the address on a map
-- **Live order tracking** with real-time updates (Socket.IO)
-- **In-app chat, plus voice and video calls** (LiveKit, with native incoming-call screens)
+- **Profile:** saved addresses, payment methods, language and currency settings, verified account status
 - **Payments** through Moyasar
 - **Media:** camera, image cropping, and video and image compression before upload
-- **QR scanning**, deep links and share
-- **Push notifications** and an app badge (Firebase)
+- **Push notifications**, deep links and an app badge (Firebase)
 - **Arabic and English**
 
 ## Provider app
